@@ -4,13 +4,10 @@
 
 I'm Howard, a student developer based in China. Most of my active work lives in private repositories for now.
 
-## 💼 Projects
+## 💼 Current Project
 
 **Noa** · *Closed-source · Active*  
 An autonomous AI VTuber system built from scratch, exploring real-time interaction and agent behavior. Implementation details stay private while it's in active development; public updates are posted on [Noa's Bilibili](https://space.bilibili.com/2121096444).
-
-**[aula-f87pro-rgb](https://github.com/howardjones-dev/aula-f87pro-rgb)** · *Open-source*  
-A Python driver for the AULA F87 Pro RGB keyboard built by reverse-engineering its HID protocol. Mostly built to play *Bad Apple!!* on keyboard lights.
 
 ## 🧰 Tech Stack
 
